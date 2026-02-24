@@ -1,0 +1,81 @@
+{
+  "source": "OCP_TSP_Atelier_TSP_Risk_Study",
+  "total_chunks": 15,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Introduction and Scope",
+      "text": "The risk study concerns the Triple Super Phosphate (TSP) production workshop at the OCP Safi site, Division Maroc Chimie. The document describes the industrial process, the main installations and equipment, the dangerous substances handled, historical accidentology (internal and external), and a structured risk analysis (APR and ADR) to identify major accident scenarios and define prevention and protection measures."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Overall TSP Process Overview",
+      "text": "Maroc Chimie operates two identical TSP production lines, each with a capacity of approximately 1,215 tonnes per day. The process steps are: grinding phosphate to a fine size, reacting it with phosphoric acid and steam in an attack tank, granulating the resulting slurry in a rotary granulator, drying the granules in a rotary dryer heated by a combustion chamber, screening to obtain the desired 2–4 mm product and recycle off-size fractions, washing process gases, bulk storage of TSP in large halls, and loading the product into rail wagons through dedicated loading stations."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Reaction Step in the Attack Tank",
+      "text": "The reaction step takes place in a 20 m3 attack tank where finely ground phosphate (around 80 micrometers) is mixed with 42% phosphoric acid and steam. A typical recipe per tonne of TSP includes roughly 130 kg of steam, 364 kg of P2O5 contained in the phosphoric acid, and about 452 kg of phosphate rock. The reaction between Ca3(PO4)2 and H3PO4 is rapid and exothermic, raising the attack tank temperature to about 104 °C. The resulting slurry, with a temperature near 80 °C and a density of around 1.5 t/m3, overflows by gravity into the granulator."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Granulation Step",
+      "text": "In the granulation step, the slurry from the attack tank is introduced into a rotary granulator with a diameter of about 3.7 m and length of 7.5 m. The granulator forms TSP granules, typically exiting at around 80 °C with about 10% moisture. Recycled material plays a key role: undersize granules below 2 mm and dust recovered from cyclones are reintroduced into the granulator as seeds for granulation, while oversize granules above 4 mm are milled and recycled. Direct granulation immediately after reaction provides denser granules and lower production costs but can increase the loss of soluble P2O5 due to incomplete reaction."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Drying and Product Moisture Control",
+      "text": "The drying step uses a large rotary dryer with a volume of about 314 m3, heated by a combustion chamber with a thermal power around 13,000 th/h. The combustion chamber operates initially on propane and then on a mixture of fuel oil and air, reaching temperatures near 1,100 °C, with gas temperature at the dryer inlet around 750 °C. The goal is to reduce product moisture to about 5% with an outlet product temperature of roughly 80 °C. Over-drying increases energy consumption and dust, while under-drying can lead to storage and caking issues; thus, moisture is a critical quality and safety parameter."
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Gas Washing and Environmental Discharges",
+      "text": "Process gases from the reaction tanks and dryers are washed in several stages before being vented to the atmosphere. Gases from the attack tanks are washed with seawater at a rate of about 10 m3/h to remove fluorinated species and acid droplets. Dryer gases, first dedusted by cyclones handling up to 180,000 Nm3/h of air, then pass through washing towers that use roughly 200 m3/h of seawater per line to remove HF, dust, and combustion gases such as CO2, NOx, and SOx. Dust-laden air from equipment like grinders, conveyors, and screens is also treated, with gas washing capacities around 65,000 Nm3/h. The wash water is discharged back to the sea without further treatment, making loss of washing efficiency or flow an environmental risk."
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Storage and Logistics for TSP and Raw Materials",
+      "text": "TSP product is stored in large bulk halls with capacities of about 2 × 20,000 tonnes and 1 × 40,000 tonnes. The product is conveyed to these halls via belt conveyors. Reclaiming from storage is performed by mechanical scrapers that push the fertilizer to conveyors feeding intermediate hoppers, typically four hoppers of around 2 tonnes each, which supply the wagon loading stations. The site has two wagon loading stations, each capable of loading two wagons simultaneously at a rate around 250 t/h. In addition, ground phosphate is stored in silos of approximately 1,500 tonnes and 300 tonnes, filled pneumatically from the grinding unit. Phosphoric acid at 42% is stored in four open-top tanks of about 550 m3 each with steel construction, rubber lining, and brick protection on the lower parts, kept around 50 °C and equipped with agitators."
+    },
+    {
+      "chunk_id": 8,
+      "topic": "Dangerous Substances and Their Hazards",
+      "text": "The main hazardous substances handled in the TSP workshop include phosphoric acid, hydrofluoric acid and fluorinated gases, fuel oil and gasoil, and TSP fertilizer dust. Phosphoric acid is classified as corrosive, causing severe burns and being capable of corroding carbon steel with hydrogen evolution. Hydrofluoric acid and hydrogen fluoride are acutely toxic and corrosive, especially at concentrations above 40%, and can cause serious damage to lungs, kidneys, liver, and bones with prolonged exposure. Fuel oil and gasoil are flammable and can be harmful or irritating, presenting fire and explosion risks in combustion systems and storage. TSP fertilizer itself is generally not classified as dangerous by labeling, but atmospheres heavily loaded with TSP dust are irritating to the eyes and respiratory tract, and thermal decomposition above about 982 °C can release hazardous gases such as fluorinated species and sulfur dioxide."
+    },
+    {
+      "chunk_id": 9,
+      "topic": "Main Hazard Sources in the Installation",
+      "text": "The main hazard sources identified in the TSP installation include: loss of containment of acids in storage tanks and transfer lines; overflows and leaks from the attack tank; fire and explosion risks linked to the combustion chamber and dryer, including possible dust explosions; fires on belt conveyors due to blocked rollers, overheated motors, or accumulated product; failure or malfunction of gas washing systems leading to excessive atmospheric emissions of HF and dust; and mechanical hazards associated with moving equipment such as scrapers, conveyors, and rotating machinery. Corrosion of equipment and pipelines in acidic environments is a key underlying factor in many of these hazards."
+    },
+    {
+      "chunk_id": 10,
+      "topic": "Internal Accidentology at Safi TSP Workshop",
+      "text": "Internal accident history at the Safi site for the TSP workshop highlights events such as the overflow of the attack tank due to blockage of the overflow chute and lack of retention, resulting in acid spread on the floor and minor injury to an operator from acid splashes. Another recurrent issue is the extinction of the boiler or combustion chamber flame during switchover from propane to fuel oil, requiring controlled restart cycles. These internal incidents emphasize the importance of reliable level and flow management, physical retention, and robust burner control procedures."
+    },
+    {
+      "chunk_id": 11,
+      "topic": "External Accidentology: Conveyor Fires",
+      "text": "External accident data from the ARIA database describe several incidents involving conveyor fires in cement plants, fertilizer plants, and other bulk material handling facilities. Common causes include blockages of conveyor rollers, overheating of gear motors, or accumulation of product on drums. Consequences range from significant material damage and production outages to the need to evacuate surrounding populations within radii of several hundred meters. Recommended measures include systematic visual inspection following a preventive maintenance plan, strict procedures for de-clogging that require stopping the conveyor before intervention, and adequate firefighting resources such as extinguishers and internal fire brigades."
+    },
+    {
+      "chunk_id": 12,
+      "topic": "External Accidentology: Acid Storage and Pipelines",
+      "text": "Several external accidents relate to acid storage and conveyance. One major case involved the collapse of a vertical acid tank, releasing about 100 tonnes of an acid mixture, due to an unfavorable tank geometry, frequent filling-emptying cycles, an inappropriate resin material, and the presence of fixed structures attached to the tank shell. Other cases involve long SVR pipelines carrying acidified effluents, where multiple leaks occurred especially near bends because of stress corrosion and material inadequacy. Lessons learned include the need for tank designs that limit mechanical stress and fatigue, careful material selection compatible with acidic environments, avoidance of rigid attachments to tank shells, installation of retention and leak detection, and implementation of preventive maintenance plans and instrumentation such as flow and pressure monitoring."
+    },
+    {
+      "chunk_id": 13,
+      "topic": "Risk Analysis Methodology and Critical Equipment",
+      "text": "The risk study uses a Preliminary Risk Analysis (APR) to identify critical equipment and an in-depth Detailed Risk Analysis (ADR) to identify and prioritize feared events for these items. The ADR is conducted in group sessions involving safety, operations, and supervision personnel, and uses a criticality matrix combining probability levels and severity classes. Critical equipment includes the attack tank, combustion chamber and dryer, granulator, conveyors, acid storage tanks, and gas washing units. For each, the ADR enumerates potential loss-of-containment events, fires, explosions, and mechanical failures, estimates residual risk levels, and lists existing and recommended measures. The results are used to build an action plan with priorities based on risk criticality."
+    },
+    {
+      "chunk_id": 14,
+      "topic": "Existing Safeguards and Recommended Improvements",
+      "text": "Existing safeguards at the TSP workshop include retention basins around acid tanks, routine visual inspections and patrols by operators, internal firefighting capabilities, procedures for responding to acid leaks and fires, and some instrumentation such as flowmeters and manometers on transfer lines. Recommended improvements identified in the study include installing alarms in retention areas to quickly detect leaks, enhancing communication means such as robust walkie-talkies between operators in different units, adding clear signage panels describing unloading protocols accessible to all personnel, establishing preventive maintenance plans focusing on high-risk pipelines and equipment, reinforcing lightning protection and grounding of tanks, and expanding the use of hot-work permits and fire-prevention plans across the site."
+    },
+    {
+      "chunk_id": 15,
+      "topic": "Operational Knowledge and Troubleshooting Logic",
+      "text": "The study also encodes operational knowledge for process troubleshooting. For example, low P2O5 content in TSP may be associated with incomplete reaction, insufficient acid dosing, low attack tank temperature, or suboptimal granulation conditions, suggesting checks on acid flow, attack tank temperature, and recycle ratios. High free acidity in product may indicate excess acid relative to phosphate, inadequate reaction time, or non-optimal temperature, leading to recommendations to rebalance acid and phosphate feeds and adjust temperature. Anomalies on conveyors, such as abnormal noise or hot spots, point to blocked rollers, overheated motors, or product buildup, with appropriate actions being to stop the conveyor before intervention, inspect and clean components, and verify the absence of fire. These condition–cause–action relationships provide a basis for guided operator support and intelligent agent recommendations."
+    }
+  ]
+}

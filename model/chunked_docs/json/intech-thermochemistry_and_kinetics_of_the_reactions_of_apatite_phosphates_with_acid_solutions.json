@@ -1,0 +1,36 @@
+{
+  "source": "intech-thermochemistry_and_kinetics_of_the_reactions_of_apatite_phosphates_with_acid_solutions",
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Introduction",
+      "text": "Mohamed Jemal discusses the thermodynamics of apatite phosphates in acid solutions. The text explores the importance of understanding these processes for applications such as pharmaceuticals, agriculture, and chemical engineering."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Thermochemical Data",
+      "text": "Jemal provides a review of relevant thermochemical data from sources like JANAF Thermochemical Tables (1971) and reviews existing literature on apatite phosphates. He focuses on the standard enthalpies of formation, relative stability, decomposition temperatures, and lattice energies."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Reaction Kinetics",
+      "text": "The chapter delves into reaction kinetics by discussing rate constants, activation energy, and temperature dependencies. Jemal analyzes the effects of various factors such as pH and ionic strength on the dissolution rates of apatite phosphates in acids."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Experimental Methods",
+      "text": "Jemal outlines key experimental techniques used to study apatite phosphates including thermogravimetric analysis (TGA), differential scanning calorimetry (DSC), and X-ray diffraction (XRD). He also highlights the use of spectroscopic methods like infrared (IR) and Raman spectrometry."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Application Areas",
+      "text": "The text covers applications of apatite phosphates in biomedicine, dental materials, fertilizers, and pharmaceuticals. Jemal explains how these minerals play crucial roles in various industrial processes and their importance as raw materials for products ranging from toothpaste to bone implants."
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Conclusion",
+      "text": "Jemal concludes by emphasizing the significance of a comprehensive understanding of apatite phosphates' thermodynamics, especially for developing more efficient and sustainable manufacturing methods. He suggests future research directions that could enhance our knowledge in this field."
+    }
+  ]
+}

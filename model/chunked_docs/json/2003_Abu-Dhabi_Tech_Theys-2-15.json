@@ -1,0 +1,26 @@
+{
+  "source": "2003_Abu-Dhabi_Tech_Theys-2-15",
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Introduction",
+      "text": "The topic of the document is to evaluate the effects of impurities in phosphate rocks on the quality of phosphoric acid (P2O5) produced. It highlights that the P2O5 content can vary widely depending on rock type, process used and raw material quality."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Factors Affecting P2O5 Content",
+      "text": "The P2O5 content is influenced by factors such as calcite, magnesium, ferric iron, aluminum, manganese, barium, chloride, silica and others. These elements can either contribute to or detract from the quality of the phosphoric acid product."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Phosphoric Acid Production Process",
+      "text": "The production process involves the use of a variety of impurities as raw materials, including magnesium, ferric iron, aluminum, manganese, barium, chloride and silica. These are either beneficial or detrimental depending on their concentration and form in the rock."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Impurity Effects",
+      "text": "Some impurities like magnesium can negatively affect P2O5 content, while others such as sulfuric acid can improve it. The presence of specific impurities can also impact the color and stability of the phosphoric acid."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "mode": "distributed",
+  "description": "Processing mode: 'distributed' for multi-worker mode, 'local' for single machine mode",
+  
+  "distributed": {
+    "workers": [
+      {"name": "ly", "ip": "10.42.0.195", "port": 5001},
+      {"name": "lx", "ip": "10.12.100.224", "port": 5001},
+      {"name": "llx", "ip": "10.12.100.15", "port": 5001},
+      {"name": "LAPTOP-6HPK61ER", "ip": "10.12.100.88", "port": 5001}
+    ],
+    "master_ip": "10.12.100.193",
+    "master_port": 5000
+  },
+  
+  "local": {
+    "ollama_url": "http://localhost:11434",
+    "vision_model": "qwen2.5vl:7b",
+    "chunk_model": "qwen2.5:7b",
+    "embed_model": "nomic-embed-text"
+  },
+  
+  "settings": {
+    "dpi": 200,
+    "timeout": 600,
+    "max_retries": 3
+  }
+}

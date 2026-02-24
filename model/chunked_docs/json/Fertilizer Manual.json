@@ -1,0 +1,21 @@
+{
+  "source": "Fertilizer Manual",
+  "total_chunks": 3,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Urea Reactions in Soils",
+      "text": "The document discusses the reactions of urea in soils, focusing on its hydrolysis, role of urease enzyme, adverse effects of nitrogen transformations, pH buffering capacity, and implications for urea application. Urea is considered an excreted ammonium source and can be catalyzed by urease, which exists extracellularly or within organic matter-clay complexes in soil microorganisms and plants. The rate of urea hydrolysis depends on temperature, moisture, and urease activity. In moist soils, urea is fully hydrolyzed in 2 to 3 days with an efficiency similar to other nitrogen sources for topdressing applications (up to 70%-90%). For pastureland, the average nitrogen availability ranges from 50% to 60%. The microbial process of nitrification converts ammonium to nitrate, which is acidifying as it consumes hydrogen ions and releases nitrate. The amount of acidification required for mineralization varies between materials: 20.5% N in ammonium sulfate requires 5.35 kg CaCO₃ per kg of N, while urea at 46.6% N needs only 1.80 kg CaCO₃, making it less acidic."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Acidification by Various Nitrogen Products",
+      "text": "Table 2.3 illustrates the acidification caused by different nitrogen products. Ammonium sulfate and urea are more acidic than ammonium nitrate, requiring 5.35 kg CaCO₃ per kg of N for ammonium sulfate and 1.80 kg for urea. Anhydrous ammonia is even more acidic at 1.48 kg CaCO₃ needed. Monoammonium phosphate and potassium nitrate are less acidic, with no significant acidification from calcium ammonium nitrate or dried blood. Sewage sludge products and Peruvian guano have minimal to negligible acidification. Proper urea application techniques such as incorporation, banding, or point placement at a depth of 5 to 10 cm can reduce ammonia volatilization losses, which are greater for urea than other nitrogen forms on flooded soils."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Soil Phosphorus and Its Importance",
+      "text": "Phosphorus compounds play crucial roles in energy transfer, biochemical reactions, nucleic acid synthesis, seed formation, protein synthesis, and root development. While the P content of plant tissues is about 0.1%-0.4%, it is essential for vital life processes despite its lower concentration compared to nitrogen or potassium. Phosphorus deficiencies are harder to detect than those of other nutrients but can cause significant growth and yield reductions. Orthophosphate H₂PO₄⁻ is the predominant form taken up by plants, with some organic compounds being directly absorbed. Soil orthophosphate solubility controls P availability; however, diffusion through soil solution or exudation from plant roots provide substrates for microbial populations that help dissolve P minerals in soils. The labile and nonlabile pools of P are formed from weathered apatitic minerals, with the former replenishing soil solution while the latter stores inert P compounds."
+    }
+  ]
+}

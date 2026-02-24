@@ -1,0 +1,76 @@
+{
+  "source": "Rapport_analyse_qualite_TSP_Maroc_Chimie",
+  "total_chunks": 14,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Objectif du rapport et problématique qualité TSP",
+      "text": "Ce rapport préliminaire vise à analyser l’impact des impuretés de la matière première (phosphate et acide phosphorique) sur la qualité chimique du TSP fabriqué à Maroc Chimie – site de Safi. La qualité du TSP est un enjeu majeur pour maintenir la part de marché de l’OCP sur le marché mondial du superphosphate. Deux volets principaux influencent cette qualité : (1) la maîtrise opérationnelle des paramètres de conduite par l’équipe Process, via un ensemble de paramètres clés prédéfinis, et (2) l’impact des matières premières (roche et acide), en particulier leurs impuretés, sur la stabilité du procédé et les analyses du produit fini. La problématique centrale est que le P2O5 soluble eau + soluble citrate (SE+SC) n’atteint pas la valeur cible de 46 %, alors que la forme soluble eau (SE) est conforme, ce qui révèle une insuffisance de la réaction associée au citrate par rapport à la réaction soluble eau. :contentReference[oaicite:0]{index=0}"
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Nomenclature des références P2O5 dans le TSP",
+      "text": "Les trois grandeurs de référence utilisées pour caractériser le TSP sont : (1) P2O5 SE : la fraction du P2O5 soluble dans l’eau (forme directement assimilable) ; (2) P2O5 (SE+SC) : la fraction du P2O5 soluble dans le citrate d’ammonium (eau + citrate), indicateur global de P2O5 assimilable ; (3) P2O5 T : la teneur totale en P2O5, comprenant les fractions solubles et non solubles. La non-conformité observée porte principalement sur la valeur de P2O5 (SE+SC), qui reste en dessous des spécifications commerciales (46%) alors que P2O5 SE est conforme en fabrication. :contentReference[oaicite:1]{index=1}"
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Rôle du P2O5 de la roche sur procédé et coût de production",
+      "text": "Une teneur élevée en P2O5 dans la roche phosphatée améliore à la fois la qualité de la roche et la facilité de traitement : (1) moins de place pour les impuretés dans la roche, donc moins de matières insolubles dans l’engrais et moins d’impuretés à éliminer pendant la fabrication de l’acide phosphorique, (2) baisse des consommations spécifiques de roche et d’acide pour produire une tonne d’engrais, donc réduction du coût de production. Inversement, une baisse du titre P2O5 dans la roche implique davantage d’impuretés et augmente la complexité des réactions et des consommations. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Effet du CaO et ratio CaO/P2O5",
+      "text": "Le CaO joue un double rôle : (1) il consomme l’acide sulfurique selon la réaction CaO + H2SO4 → CaSO4 + H2O, ce qui influence la consommation de sulfates ; (2) il assure la liaison du phosphore pour former les phosphates mono- et bicalciques (monocalcique et bicalcique) constituant le TSP. Il est plus pertinent d’étudier le rapport CaO/P2O5 plutôt que la teneur de CaO isolée. Dans la roche, le CaO est généralement associé au P2O5, Al2O3 et MgO. Une diminution de 0,05 du rapport CaO/P2O5 est typiquement corrélée à une nette augmentation du titre P2O5 (BPL), une diminution d’environ 0,40 % de MgO ou une augmentation d’environ 0,25 % d’Al2O3. Une augmentation du rapport CaO/P2O5 entraîne, pour une même qualité de TSP, une hausse de la consommation spécifique d’acide phosphorique et une baisse de la consommation de roche, mais également une tendance à la diminution du titre TSP. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Rôle du MgO et ratios R2O3 et R2O3+MgO",
+      "text": "Le MgO est présent surtout sous forme de dolomite (carbonate de calcium et de magnésium). L’oxyde de magnésium forme des précipités avec le fluor durant la phase de réaction ; une teneur élevée en MgO est donc indésirable quand l’acide phosphorique est destiné à la production de phosphates d’ammonium ou d’engrais phosphatés solubles. Les rapports d’impuretés sont critiques : (1) le MER R2O3 = (Fe2O3 + Al2O3) / P2O5 doit en général être inférieur à environ 0,10 ; (2) le rapport (R2O3 + MgO) / P2O5 doit en général rester inférieur à environ 0,12. Au-delà de ces seuils, des problèmes de traitement apparaissent : séchage difficile, présence de phosphates non solubles dans le produit fini, difficultés de filtration du gypse en acide phosphorique. :contentReference[oaicite:4]{index=4}"
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Impact de SiO2 et des composés fluosilicatés",
+      "text": "La silice (SiO2), particulièrement lorsqu’elle est non réactive (cas du phosphate de type G10), provoque une usure accrue des appareils (érosion des agitateurs, pompes), des encrassements internes, ainsi qu’une réduction de la filtrabilité du gypse en production d’acide phosphorique. Une silice excédentaire non réactive favorise également des réactions secondaires formant des composés tels que MgSiF6·6H2O, Na2SiF6, K2SiF6 et H2SiF6, qui agissent comme ballast dans le produit fini et augmentent l’effet de dilution, notamment via leurs fortes eaux de cristallisation (cas de MgSiF6·6H2O). :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Effet de Fe2O3 et Al2O3",
+      "text": "L’alumine (Al2O3) et l’oxyde de fer (Fe2O3) sont particulièrement indésirables. Après dissolution du phosphate par l’acide, ils forment des phosphates insolubles d’aluminium et de fer, ce qui diminue la teneur en P2O5 soluble (SE et SE+SC) dans le TSP. Ils dégradent également la filtrabilité du gypse pendant la production d’acide phosphorique. La limite commerciale supérieure à considérer pour ces impuretés est intégrée dans le ratio R2O3 = (Fe2O3 + Al2O3) / P2O5, qui doit rester inférieur à environ 0,10 pour éviter des difficultés de procédé et des non-conformités qualité. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+      "chunk_id": 8,
+      "topic": "Réactions principales du TSP – formation mono- et bicalcique",
+      "text": "Les réactions principales du triple superphosphate sont : (1) formation de phosphate mono calcique monohydrate : Ca3(PO4)2 + 4 H3PO4 + 3 H2O → 3 Ca(H2PO4)2·H2O ; (2) formation de phosphate di calcique dihydrate : Ca3(PO4)2 + H3PO4 + 6 H2O → 3 CaHPO4·2H2O. La première réaction conduit à la forme Ca(H2PO4)2·H2O, très soluble dans l’eau et donc directement assimilable (P2O5 SE). La seconde produit CaHPO4·2H2O, non soluble dans l’eau mais soluble dans le citrate d’ammonium (participe au P2O5 SE+SC). La bonne progression de la réaction (2) est fondamentale pour atteindre le 46 % P2O5 SE+SC visé. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+      "chunk_id": 9,
+      "topic": "Réactions secondaires majeures liées aux impuretés",
+      "text": "Plusieurs réactions secondaires résultent des impuretés de la roche et de l’acide phosphorique : 2 CaF2 + 4 H3PO4 + SiO2 → 2 CaH4(PO4)2·H2O + SiF4 ; Al2O3 + 2 H3PO4 → 2 AlPO4·H2O + H2O ; Fe2O3 + 2 H3PO4 → 2 FePO4·H2O + H2O ; 3 Na2O + 4 H3PO4 → 2 Na3PO4 + 6 H2O ; 3 K2O + 4 H3PO4 → 2 K3(PO4)2 + 6 H2O ; 3 MgO + 2 H3PO4 → Mg3(PO4)2 + 3 H2O ; MgO + H2SiF6 → MgSiF6·6H2O + H2O ; Na2O (ou K2O) + H2SiF6 → Na2SiF6 (ou K2SiF6) + H2O ; 3 SiF4 + 2 H2O → 2 H2SiF6 + SiO2. Ces réactions consomment de l’acide, génèrent des phases phosphatées peu solubles ou des composés fluosilicatés hydratés ballastant le produit, réduisent la part de P2O5 soluble et augmentent la part d’impuretés inertes, ce qui agit à la fois sur la qualité chimique et sur les performances de procédé (filtration, séchage, encrassement). :contentReference[oaicite:8]{index=8}"
+    },
+    {
+      "chunk_id": 10,
+      "topic": "Double effet des impuretés – dilution et limitation chimique",
+      "text": "Les impuretés dans la roche et l’acide ont un double effet sur la qualité chimique des engrais. (1) Effet de dilution directe : des composés contenant Ca, Na, K ou d’autres cations et considérés comme inertes ne réagissent pas avec le phosphore dans les conditions de fabrication ; ils occupent une fraction de la formulation qui aurait pu être utilisée pour augmenter la teneur totale en nutriments (P), et certains, comme MgSiF6·6H2O, contiennent de fortes eaux d’hydratation non éliminables par séchage, ce qui renforce encore l’effet de dilution. (2) Effet de limitation chimique : de nombreuses impuretés (Fe, Al, Mg…) réagissent avec le phosphore (et l’ammoniac pour les produits azotés), formant des composés phosphatés moins solubles. Elles limitent chimiquement les formulations possibles et rendent la cinétique de réaction plus complexe. Les réactions ne sont pas indépendantes, des synergies et compétitions apparaissent, si bien qu’aucun modèle simple unique ne peut décrire l’ensemble du système ; les concentrations relatives des impuretés contrôlent une partie de ces réactions concurrentes. :contentReference[oaicite:9]{index=9}"
+    },
+    {
+      "chunk_id": 11,
+      "topic": "Spécifications TSP du marché et performances Maroc Chimie 2018",
+      "text": "Le marché du TSP est dominé par plusieurs grands producteurs (OCP, Mosaic, Agrium, Eurochem, Agropolychim, etc.). Le TSP existe sous plusieurs gammes mais le TSP à 46 % P2O5 soluble eau + citrate reste le plus concentré et le plus recherché. Les spécifications des produits TSP de divers producteurs (Agrium, Mosaic, Agropolychim, GCT…) montrent des niveaux de P2O5 total et SE+SC typiquement autour ou au-dessus de 46 %, avec des niveaux maîtrisés d’acide libre et d’humidité. Les analyses moyennes des navires chargés à Maroc Chimie en 2018 montrent environ : P2O5 SE 43,85 %, P2O5 (SE+SC) 45,28 %, P2O5 total 46,90 %, acide libre 1,65 % et humidité 3,42 %. Le TSP Maroc Chimie est ainsi légèrement en deçà du 46 % SE+SC ciblé, ce qui motive l’étude d’impact des impuretés. :contentReference[oaicite:10]{index=10}"
+    },
+    {
+      "chunk_id": 12,
+      "topic": "Évolution des impuretés de la roche et impact sur la qualité TSP",
+      "text": "Les historiques sur cinq ans montrent : (1) une diminution progressive du titre P2O5 de la roche consommée depuis 2014, ce qui signifie davantage de place pour les impuretés et donc une plus grande probabilité de réactions secondaires défavorables ; (2) une augmentation du rapport CaO/P2O5, ce qui accroît la consommation spécifique d’acide phosphorique et tend à réduire le titre du TSP ; (3) une hausse du % MgO et du % SiO2, et donc du ratio combiné (MgO + SiO2) / P2O5, ce qui impacte négativement la cadence de production, la filtrabilité, l’encrassement et la qualité du TSP. Ces évolutions corroborent la baisse observée de P2O5 (SE+SC) à la fabrication au fil des années. :contentReference[oaicite:11]{index=11}"
+    },
+    {
+      "chunk_id": 13,
+      "topic": "Paramètres de conduite, contraintes de P2O5 SE, acide libre et humidité",
+      "text": "En fabrication, les lignes sont pilotées principalement par : P2O5 soluble eau, acide libre et humidité. Ces analyses de pilotage sont la seule base de l’opérateur pour juger la conformité du produit en temps réel. L’historique montre que pour maintenir un niveau acceptable de P2O5 SE à la fabrication, l’équipe Process est contrainte d’augmenter la teneur en acide libre. Cette augmentation est toutefois limitée par plusieurs contraintes : dégradation granulométrique (granules friables), augmentation excessive des poussières, encrassement prématuré des équipements. Des essais ont été menés : (1) augmentation de P2O5 SE à la réaction pour voir l’impact sur P2O5 (SE+SC), sans amélioration notable ; (2) réduction de la cadence de production pendant 15 jours pour vérifier l’effet du temps de séjour sur la qualité chimique, avec résultats non concluants. :contentReference[oaicite:12]{index=12}"
+    },
+    {
+      "chunk_id": 14,
+      "topic": "Méthodes d’analyse, incertitudes et plan d’action",
+      "text": "Trois familles de méthodes analytiques sont utilisées le long de la chaîne de valeur TSP : (1) méthodes normalisées (gravimétriques) pour la caractérisation des navires, par exemple NF EN 15957 + NF EN 15959 pour P2O5 (eau + citrate), NF EN 12048 pour l’humidité, NF EN 15958 + NF EN 15959 pour P2O5 eau, ISO 6598 pour P2O5 total, avec des incertitudes typiques de l’ordre de 0,6–0,8 % ; (2) méthodes internes de pilotage (volumétrie pour P2O5 eau et acide libre, dessiccateur halogène pour l’humidité) ; (3) méthodes mixtes (extraction normalisée + dosage interne par colorimétrie à flux continu) pour la production journalière et le déstockage. Les écarts entre méthodes à chaque stade de caractérisation sont une source possible de divergences sur les spécifications. Un plan d’action a été défini incluant : essais d’augmentation de P2O5 SE, essais de réduction de cadence, relecture et confirmation d’analyses de navires, tarage des instruments de la chaîne de réaction (dosimètres, débitmètres, sondes de température), essais avec acide à 1 % de solides et avec granulométrie 90 % < 80 μm, ajout de CaCO3 pour favoriser la réaction (2) via le pH, étude de l’utilisation de phosphate moins impur (ex. Khouribga), essai avec acide BG de MP2 et étude pour augmenter le temps de séjour en réaction par modification de la section de réaction. :contentReference[oaicite:13]{index=13}"
+    }
+  ]
+}

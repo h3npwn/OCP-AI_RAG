@@ -1,0 +1,11 @@
+Preface
+
+According to the United Nations, world population will reach 8.5 x 10^9 in 2025. Over 93% of the growth will occur in the developing countries. Such unprecedented growth in population will create equally unprecedented pressures on the natural resource base—land, water, and air—to produce adequate food, fiber, and raw materials to meet the growing demand.
+
+The United Nations projects that the number of people living in absolute poverty will increase from 1.2 x 10^9 today to 1.5 x 10^9 by 2025. Today, more than 700 million people in the developing countries do not have access to sufficient food to lead healthy, productive lives. If current trends in population growth and food production continue, by the year 2025, the World Bank estimates that Africa alone will have an annual food shortage of 250 million tonnes.
+
+To solve these seemingly insurmountable problems, the United Nations forecasts that agricultural output must be tripled and people must have the income to buy it. With increasingly limited land under cultivation, sustainable food security cannot be achieved without the benefits of intensified agriculture—the key to alleviating poverty. The adoption of improved technology and the application of modern inputs of agriculture, including inorganic and organic fertilizers, can significantly boost food supply and help to protect the environment. In fact, Dr. Norman Borlaug, 1970 Nobel Peace Prize recipient, has said that "the use of chemical fertilizers must be expanded two- to threefold to maintain soil fertility and productivity in the developing countries over the next 25 years if the world is to feed itself."
+
+The publication of this edition of the Fertilizer Manual is timely in that the World Food Summit was held in Rome in November 1996. At this Summit, policymakers from around the world discussed the global challenges created by a burgeoning population, shrinking land area available for food production, and mounting food insecurity.
+
+The last revision of the Fertilizer Manual was published in 1979. Since that time, major advances in fertilizer technology have occurred, resulting in more energy-efficient processes and reductions in the cost of production. This edition of the Fertilizer Manual provides planners with information on these new advances.

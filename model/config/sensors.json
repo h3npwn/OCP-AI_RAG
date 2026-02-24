@@ -1,0 +1,98 @@
+{
+  "reactor_temperature": {
+    "unit": "°C",
+    "min": 100,
+    "max": 110,
+    "target": 104,
+    "description": "Température cuve d'attaque",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "slurry_temperature": {
+    "unit": "°C",
+    "min": 75,
+    "max": 85,
+    "target": 80,
+    "description": "Température bouillie sortie",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "steam_pressure": {
+    "unit": "bar",
+    "min": 5,
+    "max": 7,
+    "target": 6,
+    "description": "Pression vapeur",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "acid_flow_rate": {
+    "unit": "m³/h",
+    "min": 35,
+    "max": 42,
+    "target": 38,
+    "description": "Débit acide phosphorique 42%",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "rock_feed_rate": {
+    "unit": "t/h",
+    "min": 25,
+    "max": 35,
+    "target": 30,
+    "description": "Débit phosphate broyé",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "steam_flow_rate": {
+    "unit": "t/h",
+    "min": 3,
+    "max": 5,
+    "target": 4,
+    "description": "Débit vapeur",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "granulator_output_temp": {
+    "unit": "°C",
+    "min": 55,
+    "max": 65,
+    "target": 60,
+    "description": "Température sortie granulateur",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "product_humidity": {
+    "unit": "%",
+    "min": 8,
+    "max": 12,
+    "target": 10,
+    "description": "Humidité produit granulé",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "dryer_gas_flow": {
+    "unit": "kNm³/h",
+    "min": 160,
+    "max": 200,
+    "target": 180,
+    "description": "Débit gaz sécheur",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "scrubber_water_flow": {
+    "unit": "m³/h",
+    "min": 180,
+    "max": 220,
+    "target": 200,
+    "description": "Débit eau mer laveur",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "hf_emission": {
+    "unit": "mg/Nm³",
+    "min": 0,
+    "max": 5,
+    "target": 2,
+    "description": "Émission HF (limite réglementaire: 5 mg/Nm³)",
+    "source": "MC - Atelier TSP.pdf"
+  },
+  "production_rate": {
+    "unit": "t/h",
+    "min": 45,
+    "max": 55,
+    "target": 50,
+    "description": "Cadence production TSP",
+    "source": "MC - Atelier TSP.pdf"
+  }
+}

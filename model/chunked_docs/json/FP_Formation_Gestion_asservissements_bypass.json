@@ -1,0 +1,81 @@
+{
+  "source": "FP_Formation_Gestion_asservissements_bypass",
+  "total_chunks": 15,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Objectif du standard – maîtrise process, sécurité et performance",
+      "text": "Le standard « Gestion des asservissements & Bypass » fait partie des Standards de la Fonction Process. Il vise à assurer la maîtrise du procédé en combinant performance et sécurité. La maîtrise du process repose sur plusieurs moyens complémentaires : sensibilisation des équipes, contrôle des paramètres, maintenance préventive et surtout utilisation d’asservissements qui offrent une régulation optimale et continue pour maintenir l’installation dans une zone de fonctionnement maîtrisée et sûre."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Définition d’un système asservi et rôle des capteurs",
+      "text": "Un système asservi est un système commandé automatiquement par un générateur de commande, qui ajuste le signal en fonction de l’écart entre la consigne définie par l’utilisateur et la valeur mesurée en sortie. Le schéma fonctionnel comprend : une consigne, un comparateur calculant l’écart consigne–mesure, un élément de contrôle qui génère la commande envoyée au procédé, et un capteur qui fournit la mesure de sortie. Les asservissements sont utilisés à la fois pour le contrôle de l’installation (performance) et la sécurité."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Types d’asservissements – procédé (DCS) vs sécurité (SIS)",
+      "text": "Deux grands types d’asservissements sont distingués. L’asservissement de procédé (interlock process ou asservissement DCS) vise à maintenir un paramètre du procédé dans une plage de fonctionnement définie (mise en repli) ou à le conformer à une consigne de régulation. L’asservissement de sécurité SIS (interlock de sécurité) est un automatisme configuré dans un Système Instrumenté de Sécurité conforme à la norme IEC 61511, dont l’unique objectif est de mettre le procédé dans un état sûr (mise en repli de sécurité) et de le maintenir dans cet état jusqu’à disparition de la condition dangereuse."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Utilité des limites et séparation process / sécurité",
+      "text": "Les réglages de seuils pour un paramètre se structurent en limites basses et hautes (process) et en limites de sécurité plus éloignées : limite basse sécurité et limite haute sécurité. La plage centrale correspond à l’intervalle sûr d’opération. Les asservissements de procédé servent à maintenir le paramètre dans la plage de fonctionnement définie, tandis que les asservissements de sécurité SIS prennent le relais lorsque les limites de sécurité sont franchies afin de remettre le paramètre dans son état sûr et protéger l’installation et les personnes."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Identification et recensement des asservissements",
+      "text": "La première étape de gestion consiste à recenser tous les asservissements. Les sources d’information sont : les PID (équipements, canalisations, instruments), les schémas fonctionnels (séquences et logiques d’automatisation), les spécifications d’instruments (paramètres et fonctionnalités), les manuels opératoires (procédures et scénarios d’utilisation), les rapports d’analyse de risques PHA/HAZOP (asservissements critiques de sécurité) et les études LOPA (classement des barrières de réduction de risques et identification des asservissements associés). Le recensement est consolidé dans un fichier « Liste des asservissements » standardisé (FO01-OPS-FP-01)."
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Conventions de nommage pour SIS, DCS et régulations",
+      "text": "Une convention de nommage spécifique permet de différencier clairement les instruments SIS des instruments non SIS (DCS) et des boucles de régulation. Pour la sécurité, les tags de seuil utilisent par exemple FSHH/FSH/FSL/FSLL pour le débit, TSHH/TSH/TSL/TSLL pour la température, PSHH/PSH/PSL/PSLL pour la pression, et LSHH/LSH/LSL/LSLL pour le niveau. Pour le procédé (DCS), les équivalents sont FXHH/FXH/FXL/FXLL, TXHH/TXH/TXL/TXLL, PXHH/PXH/PXL/PXLL, LXHH/LXH/LXL/LXLL. Les régulateurs sont typés FIC/TIC/PIC/LIC et les actionneurs FCV/TCV/PCV/LCV. Cette normalisation facilite l’identification rapide de la nature de chaque asservissement."
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Conception des SIS – niveaux SIL, FRR et comportements en défaut",
+      "text": "La conception des fonctions de sécurité repose sur le niveau SIL requis, déterminé à partir du facteur de réduction de risque (FRR) nécessaire pour atteindre un niveau de risque acceptable. On distingue SIL1, SIL2, SIL3 avec des plages de probabilité de défaillance à la demande associées et des FRR typiques (par exemple 10–100 pour SIL1, 100–1000 pour SIL2). Le choix d’instruments doit privilégier des équipements éprouvés par l’usage et/ou certifiés SIL au niveau requis. Un calcul SIL (via LOPA) permet de valider le niveau de sécurité et de définir les périodicités de test. La gestion des défauts doit être prévue : option 1 – mise en état sûr du procédé en cas de défaut (préférée pour SIL élevé), option 2 – inhibition de l’instrument pour éviter un déclenchement intempestif (cas Feu & Gaz), option 3 – ignorer le défaut si le niveau de sécurité requis est faible et que l’on privilégie la disponibilité sans dégrader la sécurité."
+    },
+    {
+      "chunk_id": 8,
+      "topic": "Réarmement, premier défaut et modes de régulation",
+      "text": "Après un déclenchement de sécurité, un réarmement manuel est requis pour revenir à l’état normal, même si les conditions dangereuses ont disparu. Le réarmement doit être effectué par un opérateur qualifié disposant des privilèges adéquats et faire l’objet de modes opératoires précis. La gestion du premier défaut suppose qu’il soit clairement identifiable et tracé du moment de son apparition jusqu’à sa disparition (par exemple via une signalisation spécifique sur l’IHM). Concernant les boucles de régulation, trois modes sont définis : AUTOMATIQUE (consigne opérateur, régulation PID), CASCADE (consigne provenant d’une logique externe, régulation PID) et MANUEL (pilotage direct de la sortie sans algorithme). Lors d’un asservissement de sécurité ou procédé, il convient de réaligner les régulations en position sécuritaire, par exemple en forçant le mode en MANU et en ramenant la sortie à 0 %, avec dérogation selon les standards qualité."
+    },
+    {
+      "chunk_id": 9,
+      "topic": "Bypass – définition, méthodes et raisons",
+      "text": "Un bypass d’asservissement est une action ou installation empêchant tout ou partie du fonctionnement d’un automatisme, en contournant temporairement le système de contrôle automatique pour permettre au procédé de fonctionner hors de l’intervalle cible. Il peut être appelé shunt, inhibition, mise en échec, désactivation, verrouillage, forçage ou blocage. Les méthodes principales sont : inhibition du signal d’entrée (capteurs), inhibition du signal de sortie (actionneurs) et inhibition de la fonction d’automatisme (par exemple bypass d’une SIF). Le standard recommande de privilégier le bypass des capteurs plutôt que celui des actionneurs. Deux grandes familles de raisons existent : bypass de maintenance (défaillance d’un instrument, besoin de continuer à produire pendant l’intervention) et bypass de démarrage ou d’exploitation (startup override) pour inhiber temporairement une condition déclenchante lors du démarrage alors que le procédé est en situation normale."
+    },
+    {
+      "chunk_id": 10,
+      "topic": "Gestion opérationnelle des bypass – permis, analyse de risques et livrables",
+      "text": "Les interlocks susceptibles d’être bypassés doivent être identifiés et listés. Cette liste, couvrant asservissements SIS et DCS, est documentée et validée dans un formulaire standard « Liste des interlocks autorisés à être bypassés avec permis ». La procédure de pose/dépose comprend : identification de l’interlock et analyse des causes, définition du mode de bypass (automatique, temporisé, manuel, individuel ou groupé en tenant compte d’un nombre limite), analyse des risques (identification des dangers, évaluation des risques, définition de mesures compensatoires), émission d’un permis de bypass avec niveaux d’autorisation selon la durée et la criticité (moins d’un jour : HC production ; 1 à 7 jours : responsable HC ; plus de 7 jours ou sécurité : responsable entité ou site), pose et suivi par personne autorisée avec enregistrement systématique en salle de contrôle, et dépose prioritaire du bypass dès la fin de l’opération. Les livrables incluent : liste des asservissements à bypasser (FO01-OPS-FP-01), permis de bypass de démarrage (FO03), permis de bypass (FO05), suivi des bypass (FO06) et modes opératoires associés."
+    },
+    {
+      "chunk_id": 11,
+      "topic": "Gestion des alarmes – cycle de vie et philosophie",
+      "text": "La gestion des alarmes suit un cycle de vie structuré : définition d’une philosophie et d’objectifs, identification des alarmes nécessaires, rationalisation (analyse, priorisation, réglage des seuils pour éviter la surcharge), conception détaillée, implémentation, exploitation, maintenance, monitoring & assessment, management of change et audit. Une alarme est un signal sonore et visuel destiné à attirer l’attention de l’opérateur sur un problème nécessitant une intervention, déclenché lorsqu’une mesure dépasse un seuil prédéfini. La philosophie vise à adapter les alarmes aux différents modes de fonctionnement, aider l’opérateur à réagir correctement, éviter l’activation inutile des systèmes de sécurité, atténuer les conséquences en cas de défaillance du SIS et fournir des informations utiles pour les analyses post-incident. Une bonne alarme doit être pertinente, unique, déclenchée au bon moment, priorisée, compréhensible, diagnostique, conseillère et focalisée sur les problèmes importants."
+    },
+    {
+      "chunk_id": 12,
+      "topic": "Typologie, priorisation, nommage et rationalisation des alarmes",
+      "text": "Les principaux types d’alarme sont : alarmes de seuil (haut, très haut, bas, très bas), alarmes TOR (tout-ou-rien), alarmes de déviation, alarmes de taux de changement, alarmes calculées, alarmes recette/batch, alarmes système (défauts CPU, cartes E/S) et alarmes instrument (hors échelle, court-circuit). La priorité d’une alarme est basée sur la gravité des conséquences (humaines, environnementales, économiques) et le temps de réaction disponible : priorité haute (<10 min), moyenne (10–20 min), basse (20–30 min), avec distinctions sonores et couleurs adaptées. Une convention de nommage par variable facilite la compréhension : FAHH/FAH/FAL/FALL pour débit, TAHH/TAH/TAL/TALL pour température, PAHH/PAH/PAL/PALL pour pression, LAHH/LAH/LAL/LALL pour niveau. La rationalisation consiste à appliquer des règles pour réduire les alarmes non pertinentes en s’appuyant sur statistiques, outils spécialisés et méthodes de réduction : conditionnement, temporisation, filtrage du premier ordre, hystérésis, alarmes de groupe, réglage de seuils, suppression des alarmes de nuisance ou sans action, et amélioration de la qualité de l’instrumentation."
+    },
+    {
+      "chunk_id": 13,
+      "topic": "Gestion des privilèges – asservissements et alarmes",
+      "text": "Les utilisateurs sont regroupés en profils (opérateur, superviseur, ingénieur, maintenance, administrateur), chacun avec un ensemble de privilèges. Un utilisateur hérite des droits de son groupe, avec possibilité d’ajouts. Pour les asservissements, les privilèges couvrent notamment : acquittement d’alarmes, réarmement d’asservissements, navigation synoptiques, commandes sur vannes et moteurs SIS, modification des paramètres (seuils), pose/dépose de bypass de maintenance, autorisation de pose de bypass et dépose globale. Pour les alarmes, plusieurs actions sont différenciées par droit : création d’une alarme, modification de seuil, acquittement, masquage temporaire, mise hors service, suppression. Une fiche de privilèges standard (FO07-OPS-FP-01) doit formaliser ces droits pour chaque fonction (opérateur salle de contrôle, chef d’équipe, HC process, instrumentation, etc.)."
+    },
+    {
+      "chunk_id": 14,
+      "topic": "Maintenance des asservissements SIS, défaillances et proof tests",
+      "text": "Une défaillance SIF survient lorsque la fonction de sécurité spécifiée n’est pas respectée. Les défaillances peuvent être complètes (perte totale de signal, vanne qui ne bouge pas, fermeture intempestive) ou partielles (dérive de signal, fermeture lente). Elles sont classées en sécuritaires détectées, sécuritaires non détectées, dangereuses détectées et dangereuses non détectées, ces dernières étant les plus critiques. La détection repose sur diagnostic automatique et tests de preuve périodiques (IEC 61508/61511) destinés à révéler les pannes dangereuses non détectées. Deux paramètres clés sont le taux de couverture du proof test et l’intervalle de test. Une approche type AMDEC permet d’identifier tous les composants de la SIF (tuyauteries d’impulsion, vannes d’isolement, chauffage, transmetteurs, cartes d’E/S, logiqueur), leurs modes de défaillance, la probabilité associée et la méthode de test, puis de déterminer les modes non couverts et le facteur de couverture. La maintenance préventive planifiée (calibration, révision des vannes, sauvegardes logicielles) doit être gérée via GMAO, complétée si possible par maintenance prédictive basée sur diagnostics intégrés."
+    },
+    {
+      "chunk_id": 15,
+      "topic": "Pilotage de la performance et plan de déploiement du standard",
+      "text": "Le pilotage des asservissements et bypass s’appuie sur des indicateurs clés : pourcentage d’asservissements SIS ou DCS actifs, non actifs, prêts à réarmer, bypassés ; pourcentage de barrières SIL1, SIL2, SIL3 ; nombre moyen de bypass actifs ; nombre de bypass déposés à temps / nombre total de bypass. Un plan de déploiement du standard prévoit, pour chaque site ou secteur, de : s’assurer que la liste des asservissements est complète et conforme au standard, mettre en place un programme de maintenance et de tests, élaborer les modes opératoires d’intervention sur asservissements et bypass, intégrer le planning dans la GMAO, établir et valider listes et permis de bypass (incluant démarrage), mettre en place le suivi et l’historique des bypass, définir les privilèges utilisateurs, paramétrer la codification couleur/sonore des alarmes, documenter et valider toute modification de seuil, intégrer des pages d’aide aux alarmes dans le DCS et rationaliser les alarmes."
+    }
+  ]
+}

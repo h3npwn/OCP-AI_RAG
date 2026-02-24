@@ -1,0 +1,116 @@
+{
+  "documents": [
+    {
+      "source": "Chimie_TSP_Mir",
+      "total_chunks": 12,
+      "chunks": [
+        {
+          "chunk_id": 1,
+          "topic": "OCP history, sites and fertilizer value chain",
+          "text": "OCP was created in 1920. In 1965, the first Maroc Chimie complex at Safi began valorizing Gantour/Youssoufia phosphate to produce sulfuric acid (from pyrrhotite at Kettara mine), phosphoric acid and TSP/NPK fertilizers. In 1986, the Maroc Phosphore 3&4 complex at Jorf Lasfar started valorizing Ouled Abdoun/Khouribga phosphate to produce sulfuric acid, phosphoric acid and DAP/TSP. The Jorf site includes upstream production of phosphoric and sulfuric acids and downstream workshops for TSP, MAP, NPK and other fertilizers, integrated into an export chain via storage and shipping. :contentReference[oaicite:0]{index=0}"
+        },
+        {
+          "chunk_id": 2,
+          "topic": "Main raw materials used for fertilizer production",
+          "text": "Key raw materials are: natural phosphate (mined ore) and ground phosphate (about 80% below 80 μm) for TSP; phosphoric acid produced by sulfuric acid attack of phosphate by wet process, available as ACP 29% P2O5 from attack/filtration and concentrated to ACP 54% in a concentration unit; elemental sulfur imported as solid for sulfuric acid manufacture via a double-absorption process; liquid ammonia NH3 imported at about −33 °C at atmospheric pressure and stored cryogenically in double-wall refrigerated tanks; and potash (KCl) imported as a fine solid and injected into the recycle stream of NPK granulation according to required K2O content. :contentReference[oaicite:1]{index=1}"
+        },
+        {
+          "chunk_id": 3,
+          "topic": "Role, advantages and drawbacks of TSP fertilizer",
+          "text": "Since 1965, TSP has provided roughly 15–20% of global phosphate fertilizer consumption, increasing as overall P fertilizer use increased. Its main advantage is a high concentration of phosphoric anhydride (P2O5) among simple phosphate fertilizers, with part of the P2O5 coming directly from relatively low-cost natural phosphate rock. Main drawbacks are: lower total nutrient content than ammonium phosphate fertilizers; acidity that can damage certain types of bags; and limited compatibility with some blends because of possible reactions affecting its physical condition. TSP can be produced in granular or non-granular form; the non-granular form is used as an intermediate for compound fertilizers, while granular TSP is used directly or in blends. :contentReference[oaicite:2]{index=2}"
+        },
+        {
+          "chunk_id": 4,
+          "topic": "Fundamental TSP chemistry and main reactions",
+          "text": "Triple superphosphate is a simple fertilizer containing only P2O5. It is produced by reacting finely ground natural phosphate Ca3(PO4)2 with phosphoric acid H3PO4 at an acidulation ratio (P2O5 from acid / P2O5 in phosphate) between about 2.4 and 2.6. The main objective is to form mono-calcium phosphate monohydrate Ca(H2PO4)2·H2O, which is water-soluble and directly plant-available. The predominant reaction is Ca3(PO4)2 + 4 H3PO4 + 3 H2O → 3 Ca(H2PO4)2·H2O (phosphate mono calcique monohydrate). A parallel reaction forms di-calcium phosphate dihydrate: Ca3(PO4)2 + H3PO4 + 6 H2O → 3 CaHPO4·2H2O (phosphate di calcique dihydrate). :contentReference[oaicite:3]{index=3}"
+        },
+        {
+          "chunk_id": 5,
+          "topic": "Secondary reactions and fluoride–silica chemistry",
+          "text": "Because both phosphate and phosphoric acid contain impurities, many secondary reactions occur. Examples: Ca3(PO4)2 + 2 H2SO4 + 2 H2O → Ca(H2PO4)2·H2O + 2 CaSO4·½H2O; CaCO3 + H2SO4 + ½H2O → CaSO4·½H2O + CO2 + H2O; CaCO3 + 2 H3PO4 → Ca(H2PO4)2·2H2O + CO2; CaF2 + H2SO4 + ½H2O → CaSO4·½H2O + 2 HF; CaF2 + 2 H3PO4 + H2O → Ca(H2PO4)2·H2O + 2 HF; Al2O3 and Fe2O3 react with H3PO4 to form AlPO4·H2O and FePO4·H2O. Fluorides and silicates react with acid and silica: 6 HF + SiO2 → H2SiF6 + 2 H2O (heat); H2SiF6 → SiF4 + 2 HF; Na2O + H2SiF6 → Na2SiF6 + H2O. Gaseous SiF4 reacts with liquid water in scrubbers or condensate films to form silicic acid and fluosilicic acid: 2 SiF4 + 4 H2O → Si(OH)4 + 2 H2SiF6. Silicic acid forms gel-like deposits that harden on equipment surfaces and require periodic cleaning. :contentReference[oaicite:4]{index=4}"
+        },
+        {
+          "chunk_id": 6,
+          "topic": "Solubility of main phosphate phases and standard TSP specifications",
+          "text": "The components of TSP differ strongly in solubility: mono-calcium phosphate Ca(H2PO4)2·H2O and free H3PO4 are water-soluble; di-calcium phosphate CaHPO4·2H2O is water-insoluble but soluble in ammonium citrate; tri-calcium phosphate Ca3(PO4)2 is insoluble in water and citrate but soluble in mineral acids. A standard TSP typically meets: Total P2O5 about 47%; P2O5 soluble in water + citrate about 46%; P2O5 soluble in water about 43%; free acid around 2%; moisture roughly 3.5%; and granulometry with about 90% of particles between 1 and 4 mm. :contentReference[oaicite:5]{index=5}"
+        },
+        {
+          "chunk_id": 7,
+          "topic": "Process steps in classical TSP manufacture",
+          "text": "The most common processes for direct granulation of TSP via slurry involve five main steps: (1) Reaction – finely ground phosphate is attacked by ~42% phosphoric acid in an agitated reactor; (2) Granulation – the slurry coats recycle solids (fines, crushed oversize and part of product) in a granulator; (3) Drying – moist granules are dried in a rotary drum with hot gases from a combustion chamber to reduce moisture to about 5%; (4) Classification – sieving separates on-size product (e.g. 1–4 mm) from fines and oversize, which are milled and recycled; (5) Dust collection and gas scrubbing – gases from the reactor, granulator, dryer, screens, crushers and handling equipment are dedusted (cyclones) and washed to remove dust and fluorinated gases, with recovered dust recycled to the granulator. :contentReference[oaicite:6]{index=6}"
+        },
+        {
+          "chunk_id": 8,
+          "topic": "Detailed operating parameters for the reaction stage",
+          "text": "In the AZF/AL Jorf and Maroc Chimie TSP plants, ground phosphate with 80% passing 80 μm is mixed with ~42% H3PO4 in a stirred attack tank. A premix cone is used to avoid product aspiration into the gas-cleaning system. The slurry temperature is maintained around 110 °C by steam injection to activate reaction and keep the slurry fluid. The tank is kept under slight vacuum to capture vapors and fluorinated gases. Important parameters include: acidulation rate Ta = P2O5 from acid / P2O5 in phosphate between 2.4 and 2.6; slurry density between about 1.620 and 1.660; free acid in slurry 11–13%; good agitation and use of antifoam; residence time in the attack tank roughly 45 minutes. A sufficiently fine phosphate allows production of nearly “mature” TSP at the end of manufacture. :contentReference[oaicite:7]{index=7}"
+        },
+        {
+          "chunk_id": 9,
+          "topic": "Granulation, drying and classification operating guidelines",
+          "text": "The TSP slurry from the attack tank is granulated in a conventional recycle loop comprising granulator, dryer, screens, crushers and gas-cleaning systems. The recycle product (fines and crushed oversize) serves as granulation support. A recycle ratio of about 3.5 (recycle flow / finished product flow) is typically maintained for stable granulation. Moisture of granulated product at granulator discharge is around 10%. In the rotary dryer operating co-currently with hot gases from the combustion chamber, product moisture is reduced to about 5%, and exit gas temperature must be high enough to prevent condensation downstream. Dryer outlet temperature is controlled by adjusting fuel flow and combustion/dilution air flows. After drying, screening isolates the desired size fraction as product; undersize and oversize are recycled, and associated dust is collected and returned to the granulation circuit. :contentReference[oaicite:8]{index=8}"
+        },
+        {
+          "chunk_id": 10,
+          "topic": "TSP chemical behavior during cooling and storage (Incro process view)",
+          "text": "In the Incro-type TSP process, roughly one third of product P is from phosphate rock and two thirds from 53% P2O5 acid. About 93% of the phosphorous in Moroccan-rock TSP should be in water-soluble forms (free acid and mono-calcium phosphate), while less than 4% should remain as unreacted rock. Main reactions occur in the reactor but continue during granulation and storage. Mono-calcium phosphate monohydrate tends to dehydrate with heat: Ca(H2PO4)2·H2O → CaHPO4 + H3PO4 + H2O, increasing free acid and water. This free acid can react with unreacted rock to form additional mono-calcium phosphate. On cooling, any remaining free acid tends to recombine with di-calcium phosphate, reversing part of the dehydration reaction. The aim is to minimize residual free acid, di-calcium phosphate and unreacted rock in the final TSP. :contentReference[oaicite:9]{index=9}"
+        },
+        {
+          "chunk_id": 11,
+          "topic": "NP and NPS fertilizer chemistry (ammonium phosphates and sulphate)",
+          "text": "Binary fertilizers NP and NPS contain two major nutrients (P and N). They are produced mainly by neutralizing phosphoric and sulfuric acids with ammonia. Key reactions include: H3PO4 + NH3 ⇌ NH4H2PO4 (MAP) with molar ratio NH3/H3PO4 = 1; NH4H2PO4 + NH3 ⇌ (NH4)2HPO4 (conversion of MAP to DAP); H3PO4 + 2 NH3 ⇌ (NH4)2HPO4 (overall DAP reaction); H2SO4 + 2 NH3 → (NH4)2SO4 for ammonium sulfate. The amount of sulfuric acid used in NPS production depends on final nutrient grades. These neutralization reactions are exothermic and must be controlled to manage slurry fluidity and prevent excessive free ammonia. :contentReference[oaicite:10]{index=10}"
+        },
+        {
+          "chunk_id": 12,
+          "topic": "NPK fertilizer manufacture and granulation with potash",
+          "text": "Ternary NPK fertilizers contain N, P and K. A slurry is first prepared in a pre-neutralizer by partial neutralization of phosphoric and sulfuric acids with ammonia to form an aqueous mixture of MAP, DAP and ammonium sulfate. The NH3/H3PO4 molar ratio and water content are adjusted to keep the slurry pumpable. Further ammoniation is completed in the granulator to reach the target N/P ratio of the NPK grade. Finely ground KCl is injected into the granulator recycle stream to be granulated with the slurry, its dosage set according to the required K2O content. The overall process uses the same unit operations as TSP: granulation with recycle, drying, screening, dust control and gas scrubbing. :contentReference[oaicite:11]{index=11}"
+        }
+      ]
+    },
+    {
+      "source": "SSP_TSP_Testing_Report_Jacobs_2018",
+      "total_chunks": 8,
+      "chunks": [
+        {
+          "chunk_id": 1,
+          "topic": "Scope of laboratory aging tests for SSP and TSP",
+          "text": "Jacobs’ Lakeland laboratory conducted aging tests on powder SSP and TSP products produced from an OCP K09 rock sample. The rock was characterized by size distribution, then ground to 75% passing 200 mesh (75 μm) and used to formulate SSP with 70% H2SO4 at several acid-to-rock ratios, and TSP with merchant-grade phosphoric acid diluted to about 45% P2O5 at different P2O5-to-CaO ratios. Products were aged at 50 °C, periodically sampled, ground to −200 mesh, and analyzed for total, available and water-soluble P2O5, citrate-insoluble P2O5, free acid, moisture, major oxides (CaO, Fe2O3, Al2O3, MgO, Na2O, K2O), soluble and total SiO2, SO3, sulphur and fluoride. :contentReference[oaicite:12]{index=12}"
+        },
+        {
+          "chunk_id": 2,
+          "topic": "SSP product testing – conditions and main results",
+          "text": "Fifteen 25 g K09 rock samples (P2O5 = 31.35%, CaO = 51.52%) were acidulated with 70% H2SO4 at acid-to-rock ratios of 0.55, 0.625 and 0.70 g 100% H2SO4 per g rock, then aged at 50 °C for 21 days. At 3, 7, 14, 17 and 21 days, triplicate samples were analyzed. Final SSP products after 21 days had total P2O5 between about 19.3% and 21.2% (dry basis), available P2O5 around 19.3–20.3%, water-soluble P2O5 around 17.9–19.3%, citrate-insoluble P2O5 from ~0.036 to 1.293%, and free acid as P2O5 from ~0.67% up to about 5.93% at the highest acidulation. Available/total P2O5 ranged from about 93.9% to 99.8%, and water-soluble/total from about 84.0% to 96.5%. All final SSP products were over-acidulated but of commercial grade according to FAO criteria. :contentReference[oaicite:13]{index=13}"
+        },
+        {
+          "chunk_id": 3,
+          "topic": "TSP product testing – conditions and main results",
+          "text": "Twelve 25 g K09 rock samples were acidulated with merchant-grade phosphoric acid containing 50.37% P2O5 and 1.09% CaO, diluted to about 45% P2O5. P2O5-to-CaO ratios of 2.3, 2.4 and 2.5 were targeted, corresponding to acid-to-rock P2O5 ratios of 2.9, 3.1 and 3.3. Samples were aged at 50 °C for 14 days and analyzed at 3, 7, 12 and 14 days. Final TSP products after 14 days showed total P2O5 around 50.4–51.2% (dry basis), available P2O5 around 50.3–51.1%, water-soluble P2O5 about 49.5–50.8%, citrate-insoluble P2O5 near 0.087–0.098%, and free acid as P2O5 from about 4.67% to 8.96% depending on acidulation ratio. Available/total P2O5 was approximately 99.8%, and water-soluble/total 98.1–99.2%. All final products were over-acidulated but of commercial grade, with very high P2O5 solubility and high free acid content. :contentReference[oaicite:14]{index=14}"
+        },
+        {
+          "chunk_id": 4,
+          "topic": "Reference specifications for commercial-grade SSP and TSP",
+          "text": "Jacobs uses FAO (Food and Agriculture Organization of the United Nations) specifications to determine whether SSP and TSP products are commercial grade. For SSP, key parameters are: minimum water-soluble phosphate (as P2O5) of 15.8% and maximum free acid (as P2O5) of 4%. For TSP, key parameters are: minimum total P2O5 of 46%, minimum water-soluble P2O5 of 42.5%, and maximum free acid (as P2O5) of 3%. Products exceeding these free-acid limits are considered over-acidulated even if their soluble phosphate values are high. :contentReference[oaicite:15]{index=15}"
+        },
+        {
+          "chunk_id": 5,
+          "topic": "Interpretation of aging tests – over-acidulation and P2O5 solubility",
+          "text": "The SSP and TSP aging tests demonstrate that with the tested K09 rock and acids, both SSP and TSP can reach very high available and water-soluble P2O5 fractions, often above 98% of total P2O5. However, under the studied acidulation ratios most final products are over-acidulated relative to FAO free-acid limits, particularly TSP where free acid (as P2O5) reached roughly 4.7–9.0%. This indicates that for industrial design, lower acidulation ratios, different acid strengths, longer curing times or additional neutralization steps may be needed to reduce free acid while preserving high P solubility. :contentReference[oaicite:16]{index=16}"
+        },
+        {
+          "chunk_id": 6,
+          "topic": "Additional TSP tests at lower P2O5/CaO ratio and different acid strengths",
+          "text": "Representatives from Bradley Pulverizer Company, concerned about consuming all scrubber blowdown water while using 50.37% P2O5 merchant-grade acid, requested additional TSP tests at P2O5-to-CaO ratio 2.1 and fixed acid-to-rock P2O5 ratio 2.5, but with different acid strengths (50.37%, 48.98% and 44.94% P2O5). After 7 days at 50 °C, the products showed total P2O5 ~48.7–50.8%, available P2O5 ~48.4–50.5%, water-soluble P2O5 ~47.0–49.0%, citrate-insoluble P2O5 ~0.269–0.323%, and free acid as P2O5 from ~0.12% to about 1.71%. Available/total P2O5 was about 99.3–99.5%, and water-soluble/total around 95.5–97.5%. These results show that at lower P2O5/CaO ratio and adjusted acid strength, it is possible to obtain TSP with excellent solubility and much lower free acid than in the initial tests. :contentReference[oaicite:17]{index=17}"
+        },
+        {
+          "chunk_id": 7,
+          "topic": "K09 rock and phosphoric acid raw-material composition",
+          "text": "The K09 rock used in the tests contains (wt%): 31.35 P2O5, 51.52 CaO, 0.16 Fe2O3, 0.28 Al2O3, 0.37 MgO, 0.86 Na2O, 0.052 K2O, 0.154 soluble SiO2, 1.63 SO3 and 3.97 F, plus about 683 ppm chloride. The merchant-grade phosphoric acid sample contains about 50.37% P2O5, 1.09% CaO, 0.35% Fe2O3, 0.27% Al2O3, 0.82% MgO, 0.49% Na2O, 0.078% K2O, 0.2816% soluble SiO2, 4.68% SO3, 0.77% F and about 533 ppm chloride. These analyses highlight relatively high CaO and fluorine in the rock and a small but non-negligible CaO content in the acid, both of which influence stoichiometry, impurity reactions and final fertilizer properties. :contentReference[oaicite:18]{index=18}"
+        },
+        {
+          "chunk_id": 8,
+          "topic": "As-received rock size distribution before grinding",
+          "text": "Screen analysis of the as-received K09 rock showed a relatively coarse size distribution: only small fractions above 800 μm (around 0.1% each in +20 and 20×28 mesh), with larger fractions in intermediate ranges like 35×48 mesh (315 μm) at about 2.7%, 48×65 mesh (200 μm) at about 13.0%, 65×100 mesh (160 μm) at about 35.3%, 100×150 mesh (100 μm) at around 20.7% and material below 150 mesh (finer than 100 μm) at about 27.5%. This confirms the need for grinding to achieve 75% passing 200 mesh (75 μm) for SSP/TSP test work and underlines the importance of particle-size preparation for reaction kinetics and acid consumption. :contentReference[oaicite:19]{index=19}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# intech-thermochemistry_and_kinetics_of_the_reactions_of_apatite_phosphates_with_acid_solutions - Page 28
+
+© 2011 The Author(s). Licensee IntechOpen. This chapter is distributed under the terms of the Creative Commons Attribution-NonCommercial- ShareAlike-3.0 License, which permits use, distribution and reproduction for non-commercial purposes, provided the original is properly cited and derivative works building on this content are distributed under the same license.

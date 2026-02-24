@@ -1,0 +1,11 @@
+# Bilan de matière de la production des engrais Et bilan massique et thermique de la section du séchage - ALAOUI Mohamed - Page 5
+
+Le stage représente un complément de la formation académique (théorique) acquise durant notre cursus universitaire, bien entendu qu'une formation donnée ne pourrait être complète qu'après avoir effectué des exercices pratiques, c'est dans ce cadre que durant la licence sciences et techniques option Génie chimique, nous sommes appelés à passer des stages pratiques au sein d'une entreprise
+Une fois dans le milieu professionnel on ressent nettement l’ajout qu’apportent les activités pratiques à notre formation en termes d’expérience et valorisation de notre compétence.
+Dans ce sens, et durant la période de stage, il faut essayer de rapprocher ce qui est théorique de ce qui est pratique pour qu’elle soit aussi fructueuse que possible et pour pouvoir en tirer le maximum possible d’expérience et améliorer nos compétences professionnelles.
+
+# INTRODUCTION
+
+Malgré une augmentation continue de la production alimentaire et des progrès certains dans sa distribution et son utilisation, la situation mondiale de l’alimentation est préoccupante. L’expansion restant globalement inférieure à l’accroissement de la population. Pour nourrir la population mondiale en l’an 2020, il faudrait, si elle atteint alors comme on le prévoit 8 milliards d’habitants, que la production agricole soit accrue de 50 %. La situation est même angélique dans les pays en voie de développement, aux sols souvent ingrats, et qui sont en pleine explosion démographique.
+
+La mise en valeur des terres inexploitées, qui nécessite souvent d’énormes investissements (drainage, irrigation), ne peut être envisagée qu’à long terme et ne devrait se faire qu’avec de grandes précautions si l’on veut que leur fertilité se maintienne et que l’environnement soit respecté. À court terme, l’un des moyens les plus efficaces d’augmenter fortement la production agricole réside certainement dans une utilisation rationnelle et généralisée des fertilisants (engrais minéraux). Le retour à des systèmes de culture où « l’engrais de ferme » (fumier, légumineuse...) est dominant n’est envisageable que pour des secteurs très restreints et des populations riches.

@@ -1,0 +1,21 @@
+# intech-thermochemistry_and_kinetics_of_the_reactions_of_apatite_phosphates_with_acid_solutions - Page 3
+
+Thermochemistry and Kinetics of the Reactions of Apatite Phosphates with Acid Solutions 549
+
+0.01 s resolution. 350 mL solution are introduced in the flask, and the solid is preliminarily isolated in a Pyrex ball manufactured at the extremity of a 5 mm diameter tube which is supplied with a thin bar aimed at breaking the ball to start the reaction. Experiments started by searching a quasi-steady state in which the electrical current is practically nil and the baseline deviates slightly from the horizontal line. Injection of electrical or chemical energy in the medium results in a deviation of the signal, which then becomes parallel to the previous baseline. Energy resulting from the reaction is calculated considering the corresponding shift between the baselines and the mean calibration coefficient. Calibration coefficient 'E' is calculated by dividing the calibration energy (J) over the resulting shift 'd' (mm) on the recorded paper. Three calibration experiments were performed and the error on enthalpy is determined considering the scatter between the extreme values of 'E'.
+
+Various amounts 'm_i' (mg) of each product were dissolved in the same volume of solution and the molar dissolution enthalpy 'ΔH_i' was determined. Enthalpy per mass unit was calculated according to a mathematical treatment in which the statistical weight of an experimental result depends on the corresponding variance. This procedure leads to express the dissolution enthalpy as: $\Delta_{\text{m}}H = (\sum w_i m_i \Delta H_i)/(\sum w_i m_i^2)$, in which $w_i$ is the variance, it was here assimilated to the reverse of the square of the error. The theoretical basis of this calculation was developed by Sands, 1974 and Pattengill and Sands, 1979.
+
+4. Thermochemistry of the apatites
+
+4.1 Formation enthalpy of non substituted apatites
+
+In order to determine the enthalpy of formation of any compound from dissolution results, one procedure consists in considering a particular reaction involving the compound to be studied and other solid or liquid reactants and products for which the formation enthalpies are reported in literature. This reaction can be possible, impossible or even hypothetical. Measurements of the heat evolved on dissolution of the whole constituents in the same solvent enable to derive the enthalpy of this reaction, and so to deduce the formation enthalpy of the product in concern. This way of doing is useful particularly when dissolution enthalpy value depends on the concentration of the resulting solution that is when interaction of ions in the final solution is dependent on their concentrations even when the latter are very low. In that case the formation enthalpy of the compound have to be calculated by considering values corresponding to infinite dilution. This is the case when dissolving whitlockite, Ca_{18}Mg_2H_2(PO_4)_{14}. This compound can be involved in the following reaction:
+
+16/3 Ca_3(PO_4)_2 + 2/3 Mg_3(PO_4)_2 + 2CaHPO_4 \rightarrow Ca_{18}Mg_2H_2(PO_4)_{14} \quad \text{(R1)}
+
+Dissolution of various amounts of whitlockite and of stoichiometric mixture of Ca and Mg phosphates have been performed in a 46% weight HNO_3 solution using a conduction calorimeter (Calsol) and the results are reported in figure 1. Least square processing method led to express the standard molar enthalpies 'y' versus the final concentration 'x' as y = ax^2 + bx + c, from which the enthalpy of (R1) reaction was deduced at infinite dilution as $\Delta H^{\circ}(298) = -203.3 \pm 1.6$ kJ mol^{-1}, leading to -27.93.10^3 kJ mol^{-1} as the standard enthalpy of formation of whitlockite (Ben Abdelkader et al., 2004).
+
+Variation of dissolution enthalpy on final concentration can be neglected when the drawing of the enthalpy resulting from dissolving various amounts 'm' of the same product is linear versus 'm'. This was the case for more simple apatite compounds.
+
+www.intechopen.com

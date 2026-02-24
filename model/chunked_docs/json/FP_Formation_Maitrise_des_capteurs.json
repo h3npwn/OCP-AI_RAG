@@ -1,0 +1,66 @@
+{
+  "source": "FP_Formation_Maitrise_des_capteurs",
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Objectif du standard et place dans la Fonction Process",
+      "text": "Le standard « Maitrise des capteurs » fait partie des Standards de la Fonction Process OCP. Il s’inscrit dans une vue globale qui relie Entité → Equipements & Procédés → Maitrise des paramètres → Maitrise des capteurs → Maitrise de l’échantillonnage → Analyse des écarts, au service de la Sécurité Process, de la Maitrise Qualité et de la Résolution de problèmes. Son objectif est de garantir que les capteurs utilisés pour piloter les procédés sont recensés, adaptés, entretenus, vérifiés et suivis de manière systématique, afin d’assurer la qualité, la sécurité et la performance industrielle. :contentReference[oaicite:0]{index=0}"
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Ce qu’on mesure en industrie et pourquoi",
+      "text": "Les grandeurs mesurées dans les procédés industriels se répartissent en plusieurs familles : physiques (température, pression, débit, niveau), chimiques (pH, conductivité, concentration de gaz), mécaniques (vibrations, force, couple), électriques (tension, courant, résistance) et environnementales (humidité, qualité de l’air). On mesure pour : (1) assurer la qualité en garantissant des conditions optimales de production, (2) sécuriser en protégeant installations et opérateurs, (3) optimiser le processus en réduisant les coûts et augmentant l’efficacité, (4) prévenir les pannes en détectant les anomalies avant l’arrêt, et (5) respecter les normes et réglementations environnementales. :contentReference[oaicite:1]{index=1}"
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Capteurs vs échantillonnage – deux approches complémentaires",
+      "text": "La mesure de procédé se fait par deux grandes approches : les capteurs installés en ligne et l’échantillonnage. Les capteurs nécessitent souvent un investissement initial important mais fournissent des mesures en temps réel, permettant une surveillance continue, l’intégration dans des systèmes automatisés et le déclenchement d’alarmes ou d’actions correctives sans intervention humaine. L’échantillonnage est idéal pour des analyses ponctuelles de conformité produit, permet de mesurer une large gamme de paramètres (chromatographie, spectroscopie, etc.) mais présente un délai de réponse plus long qui peut retarder les décisions opérationnelles. Une bonne stratégie de contrôle combine capteurs temps réel et analyses d’échantillons. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Recensement des capteurs – bases de la maitrise",
+      "text": "La première étape de maitrise est le recensement exhaustif des capteurs de l’installation. Les sources d’information sont : plans d’installation (emplacement des capteurs), schémas de process P&ID (connexions et paramètres mesurés), manuels d’équipement (spécifications, installation, calibration, entretien), rapports de maintenance (historique d’interventions et problèmes) et dossiers GMAO (capteurs répertoriés et état). Le recensement doit au minimum inclure tous les instruments spécifiés dans le FPP et aboutit à un « Fichier Principal des Capteurs » normalisé (référence FP-MSP-F-01) contenant pour chaque repère les informations clés : local/distant, mesurande, fluide, type de capteur, unité, technologie, marque, modèle et numéro de série. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Capteurs clés et impact sécurité, environnement, qualité et coût",
+      "text": "Pour chaque process, les capteurs clés doivent être identifiés. Un capteur est considéré comme clé lorsqu’en cas de défaillance il peut avoir un impact majeur sur la sécurité, l’environnement, la qualité, le coût ou la productivité/stabilité de marche. La sélection se fait en s’appuyant sur l’historique du process (accidents, défauts qualité, incidents) et en partageant la première liste avec des entités similaires pour l’enrichir. Règle importante : si un paramètre clé de procédé est mesuré par un capteur, alors ce capteur est automatiquement classé comme capteur clé. Ces capteurs clés bénéficieront de plans de maintenance, de vérification et de suivi de performance renforcés. :contentReference[oaicite:4]{index=4}"
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Statuts des capteurs – fiabilité et besoins d’action",
+      "text": "Afin d’évaluer l’état du parc instruments et de planifier les actions, plusieurs statuts standard sont définis : Existant Fonctionnel (capteur présent et opérationnel), Existant Non Fonctionnel (présent mais hors service ou défaillant), Manquant (non présent, installation nécessaire), Fiable (performances constantes et vérifiées), Non Fiable (pannes fréquentes ou résultats incohérents), Existant Design (installé à la conception) et Existant Installation Nouvelle (récemment installé dans le cadre d’une mise à jour ou extension). Ces statuts permettent de prioriser les interventions et les investissements sur les capteurs critiques. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Caractéristiques techniques clés des capteurs et exemple de gamme",
+      "text": "Pour vérifier qu’un capteur est adapté au paramètre mesuré, plusieurs caractéristiques doivent être contrôlées : sensibilité (capacité à détecter de petites variations), temps de réponse (vitesse de réaction aux changements), échelle de mesure (plage inférieure/supérieure de la grandeur), étendue de mesure max (URL–LRL), gamme de mesure (valeurs pour lesquelles l’instrument fournit une mesure correcte), et limites supportées LRL/URL (plus basse et plus haute grandeur que le dispositif peut mesurer). Un exemple est donné pour un transmetteur de pression différentielle utilisé en mesure de niveau : LRL/URL catalogue −1800/+1800 mbar, gamme appliquée −800 à −100 mbar, étendue de mesure 700 mbar. La bonne adéquation entre gamme du procédé et capacités de l’instrument est essentielle pour fiabilité et précision. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+      "chunk_id": 8,
+      "topic": "Signal 4–20 mA, mode dégradé et limitation de sortie",
+      "text": "Un transmetteur analogique 4–20 mA peut se retrouver en mode dégradé (crippled mode) en cas de transmetteur défectueux, rupture de ligne, court-circuit, etc. Les systèmes modernes intègrent des fonctions de diagnostic pour détecter ces situations et limiter leurs effets. Une situation de sous-plage ou sur-plage peut survenir sans déclencher d’alarme de défaut si la mesure reste mathématiquement cohérente. La fonction de limitation bloque alors la sortie à sa valeur minimale ou maximale (par exemple à 3,8 mA ou 20,5 mA selon la norme NAMUR NE43) lorsque la mesure dépasse les limites de la plage. La compréhension de ces comportements est critique pour distinguer une vraie valeur extrême d’un défaut d’instrumentation. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+      "chunk_id": 9,
+      "topic": "Maintenance, vérification, étalonnage – rôles et différences",
+      "text": "Trois pratiques complémentaires sont définies pour garantir précision, durabilité et bon fonctionnement des instruments : (1) Etalonnage – les valeurs mesurées dans un intervalle sont comparées aux résultats d’un étalon et, si nécessaire, l’instrument est ajusté pour reproduire fidèlement l’étalon ; objectif : assurer la précision, fréquence : périodique mais moins fréquente, basée sur normes (ISO 10012), réglementations et recommandations fabricants. (2) Vérification – comparaison de la valeur mesurée avec celle d’un autre instrument ou d’une valeur connue (retour d’expérience) pour confirmer le bon fonctionnement, plus fréquente entre deux étalonnages. (3) Maintenance préventive – entretien planifié (nettoyage, inspection, remplacement de pièces) pour éviter les pannes, dimensionné selon recommandations constructeur, historique GMAO et AMDEC. :contentReference[oaicite:8]{index=8}"
+    },
+    {
+      "chunk_id": 10,
+      "topic": "Planning de maintenance, modes opératoires et traçabilité",
+      "text": "La maintenance préventive des capteurs repose sur un planning formalisé, alimenté par le Fichier Principal des Capteurs, les recommandations des fabricants, l’historique des interventions et la criticité (capteurs clés). Chaque intervention sur capteur doit disposer de son mode opératoire spécifique et être documentée dans un rapport d’intervention détaillant observations, actions, résultats et recommandations de suivi. Pour étalonnage et vérification, un planning dédié est également établi. Les instruments de référence utilisés pour ces opérations doivent être répertoriés avec leurs dates de certification, et chaque contrôle/calibration doit faire l’objet d’un « Rapport de contrôle » standardisé, assurant la traçabilité métrologique. :contentReference[oaicite:9]{index=9}"
+    },
+    {
+      "chunk_id": 11,
+      "topic": "Suivi de performance des capteurs et indicateurs clés (KPI)",
+      "text": "Le standard recommande de suivre plusieurs KPI pour piloter la performance de la gestion des capteurs : (1) Taux de fiabilité = (nombre de capteurs fiables / nombre total de capteurs) × 100 ; (2) Taux de respect du planning = (nombre d’interventions planifiées réalisées / nombre total d’interventions planifiées) × 100 ; (3) Taux de défaillance = (nombre de capteurs existants non fonctionnels / nombre total de capteurs) × 100. Ces indicateurs permettent de détecter les dérives (trop de capteurs non fiables, retard de maintenance), d’orienter les plans d’action et de mesurer l’amélioration dans le temps. :contentReference[oaicite:10]{index=10}"
+    },
+    {
+      "chunk_id": 12,
+      "topic": "Livrables et plan de déploiement du standard Maitrise des capteurs",
+      "text": "Les principaux livrables exigés par le standard sont : le Fichier Principal des Capteurs (FP-MSP-F-01), les plannings d’étalonnage et de maintenance des capteurs (FP-MSP-F-02), ainsi que les modes opératoires et rapports d’étalonnage/contrôle (FP-MSP-F-04). Le plan de déploiement prévoit, pour chaque site/entité/secteur, de : lister tous les capteurs suivant le format standard, identifier les caractéristiques pour les capteurs clés, établir et intégrer dans la GMAO le plan de maintenance, élaborer les modes opératoires de calibration, enregistrer en base de données toutes les erreurs de mesure pour analyse, et mettre en place un suivi de performance (taux de réalisation du planning, fiabilité, taux de défaillance). :contentReference[oaicite:11]{index=11}"
+    }
+  ]
+}

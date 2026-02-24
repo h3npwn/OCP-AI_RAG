@@ -1,0 +1,31 @@
+{
+  "source": "article1380354431_Brahim et al",
+  "total_chunks": 5,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Phosphate Rock Dissolution Kinetics",
+      "text": "The study focuses on the kinetics of phosphate rock dissolution in phosphoric acid. A mechanism involving solid dissolution followed by neutralization is proposed for temperatures above 45°C, with an activation energy below this temperature suggesting a diffusion phenomenon."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Mechanism Proposal",
+      "text": "For temperatures above 45°C, the mechanism comprises the dissolution of the solid into Ca²⁺ and H₂PO₄⁻ followed by the neutralization of the anion. This second step is much faster than the first."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Activation Energy and Process Control",
+      "text": "Low activation energy below 45°C suggests a diffusion phenomenon, while for higher temperatures, the attack reaction seems to be controlled by a chemical process. The paper proposes a reactive mechanism with an endothermic neutralization effect starting at around 45°C."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Enthalpy Calculations",
+      "text": "Enthalpy values were calculated for different temperatures and compared. For instance, ΔHcal = Δ₁H + 20ΔneutH, showing close values to those determined iteratively. This supports the proposed mechanism."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "References and Authors",
+      "text": "The study includes references from various authors such as Abali Y, Colak S, Yarsti A (1997), Bayramoglu M, Demircolu N, Tekin T (1995), and others. Authors include Khattech I, Jemal M, Dorozhkin S V, Prakt J, Heughebaert J C, Huffman E O., Cate W E, Elmore K, Farr T D, Gioia F, Mura G, Viola A."
+    }
+  ]
+}

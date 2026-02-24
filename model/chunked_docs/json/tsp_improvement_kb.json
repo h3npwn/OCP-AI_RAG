@@ -1,0 +1,66 @@
+{
+  "source": "TSP_improvement_production_quality_OCP",
+  "total_chunks": 12,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Abstract – Key Operating Window for Good TSP Quality",
+      "text": "The study identifies essential operating conditions to obtain slurry and product that meet targeted chemical specifications: P2O5SE ≈ 33%, AL (acid not reacted) ≈ 10%, P2O5SE + Citrate ≈ 34.5%, H2O ≈ 22%, and P2O5total ≈ 39% at the slurry stage. To reach these values, the attack tank must be maintained at about 100 ± 5 °C with steam pressure between 6 and 7 bar, phosphoric acid density around 1470 g/L, and solid content in feed acid below 2%. After reaction, the slurry is granulated with a recycle ratio RT close to 3 and a K ratio between 0.1 and 0.2, which is critical for proper heat penetration into granules. During drying, outlet product humidity must be between about 3.5% and 5% to allow the reaction to continue during storage ripening. The final product particle size must be controlled between 2 and 4 mm through adapted screen mesh sizes and monitoring of the proportion of particles above 3.15 mm. In storage halls, reaction continues and an optimal ripening time of about 21 days is required to achieve the targeted final TSP composition that complies with AFCOME requirements."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Agronomic Background and Need for High-Quality Phosphate Fertilizers",
+      "text": "Phosphorus is a key nutrient for plant growth after nitrogen and participates in many physiological and biochemical functions including root development, early crop maturation, chlorophyll content, and photosynthesis, which in turn improves crop quality and yield. However, P availability in soils is limited by reactions that bind phosphate with Ca2+ and Mg2+ in alkaline pH and with Fe2+ and Al3+ in acidic soils, making a large portion of applied chemical phosphate fertilizer unavailable to plants. Excessive or poorly managed fertilizer application can also cause soil degradation and economic loss. Therefore, efficient fertilizer industry management and proper distribution of phosphate fertilizers in soil (e.g., following 4R principles) are essential to increase fertilizer use efficiency and sustain agricultural productivity."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Target AFCOME Quality Specifications for TSP Fertilizer",
+      "text": "To meet AFCOME specifications, the commercial TSP fertilizer must satisfy strict chemical and physical criteria. Chemically, minimum contents are around 47% P2O5total, 42% P2O5SE (water soluble), 46% P2O5SE + Citrate, and maximum contaminants of about 22 ppm Cd and 2% Al. Physically, the particle size distribution must be within ranges: 1–2 mm about 1–4%, 2–3.15 mm about 24–36%, 3.15–4 mm about 48–62%, 4–5 mm about 5–8%, with a median diameter D50 near 3.25 mm ± 0.25. Achieving these specifications requires a tightly controlled production chain from reaction through granulation, drying, screening, and storage, with continuous monitoring of process parameters and finished product analysis."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Saint-Gobain TSP Production Process and Global Reaction",
+      "text": "The TSP production process follows a Saint-Gobain type flowsheet: crushed phosphate and phosphoric acid (around 42% P2O5) are fed with steam into a reaction tank, then the slurry passes to a granulation step, followed by drying, classification (screening), recycling of off-size fractions, storage, and shipment. The objective of the phosphoric acid attack is to convert rock phosphate into water-soluble mono-calcium phosphate. A representative overall reaction shows phosphate being attacked by H3PO4 and water to form mono-calcium phosphate monohydrate (the main TSP component) and di-calcium phosphate dihydrate as a secondary phase. In practice, impurities in both acid and rock and variable raw material quality make the reactions more complex and often incomplete, consuming acid without converting it fully into soluble P2O5."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Effect of Phosphate Particle Size and Impurities on Reaction",
+      "text": "On a laboratory scale, ensuring that about 90% of phosphate passes a 160 μm sieve substantially increases the attack surface and facilitates the chemical reaction, allowing shorter reaction periods and lower acid consumption. However, in the industrial context other services may demand coarser size (around 80 μm), so a compromise is used. Impurities in phosphate and phosphoric acid significantly influence reaction behavior: carbonates consume H3PO4 to form less soluble phosphates, increasing TSP hardness and density and complicating granulation; Fe2O3 increases slurry viscosity; Al2O3 can have a positive effect by binding fluoride ions and improving crystallization; CaO can react with silica to mitigate its negative impact. These impurity effects explain why the theoretical stoichiometric conditions are not fully achieved in practice."
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Acidulation Rate, Temperature, Density, and Solids in the Attack Tank",
+      "text": "The acidulation rate, defined as grams of P2O5 supplied by the acid needed to attack 100 g of phosphate, is theoretically around 2 but in practice ranges from about 2.4 to 2.6 due to impurities consuming extra acid. Proper control of attack tank temperature, acid density, and solid content is crucial. The tank temperature should be kept between roughly 100 and 105 °C: above 105 °C the slurry flow becomes poor and granulation is degraded, while below 100 °C the phosphate attack is incomplete. Steam consumption is about 3–4 t/h per line at 6–7 bar and 180–220 °C, regulated through valves and injectors. Phosphoric acid density around 1480 g/L is targeted to obtain a smooth slurry; too low density (excess water) lowers temperature and makes slurry too fluid, while too high density leads to a dusty circuit and composition drifts, requiring densimeter checks. Solid content must stay below about 2% because higher solids, driven by impurities and residual H2SO4, consume acid and reduce P2O5total in the TSP."
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Granulation – Recycle Rate and K Ratio",
+      "text": "Granulation performance depends strongly on the recycle flow and the K ratio. The recycle rate is typically between 180 and 220 t/h, with a maximum capacity around 350 t/h, and provides the solid support needed for effective granulation of the incoming slurry. The K ratio, defined using the relative proportions of slurry and recycle, must be maintained between about 0.1 and 0.2. If K is below 0.1, the granulator efficiency drops and the product becomes too dusty. If K exceeds 0.2, the granulator tends to clog and requires frequent cleaning shutdowns. Temperature of the recycled product should be controlled between roughly 70 and 76 °C to ensure good heat transfer and proper solidification of granules."
+    },
+    {
+      "chunk_id": 8,
+      "topic": "Drying – Temperature, Humidity, and Residence Time",
+      "text": "In the dryer, the hot gas flow must be regulated to achieve a product outlet temperature around 76 °C, with heating occurring progressively as the product moves through the dryer. The drying temperature is limited by the melting and decomposition temperatures of TSP: the melting point is on the order of 190 °C and decomposition near 240 °C, so overheating must be avoided. The product leaves the dryer with about 5% moisture; this residual humidity is important because it allows the residual reaction between unreacted acid and unreacted phosphate to continue during storage. If humidity drops below about 3.5%, the reaction essentially stops and the final chemical specifications may not be reached. Drying time depends mainly on dryer rotation speed and inclination; a typical rotation is about 3.5 rpm with a 3% slope for a maximum capacity of 350 t/h, ensuring adequate heat penetration in a relatively short time."
+    },
+    {
+      "chunk_id": 9,
+      "topic": "Screening and Sieve Size Changes to Meet AFCOME Granulometry",
+      "text": "After drying, granules have a wide size range and must be classified to extract the target 2–4 mm fraction; fines and oversize are recycled to the granulator after crushing as needed. The plant modified the lower sieve meshes from 2/50 and 2.5/30 mm to 3/50 and 3.2/30 mm to reduce the quantity of fines below 2 mm in the finished product and improve conformity with the [1–2) mm interval required by AFCOME. For a 4 mm cut, upper sieve opening should be between about 4.4 and 4.8 mm, and for a 2 mm cut, lower sieve opening between about 2.2 and 2.4 mm. With these mesh settings, upper sieve efficiency exceeded 90%. Graphical analysis of North and South production lines before and after the sieve changes showed a clear improvement in compliance rates for the [1–2) mm fraction, median diameter D50, and the [4–5) mm fraction."
+    },
+    {
+      "chunk_id": 10,
+      "topic": "Role of the >3.15 mm Fraction and Product Conformity",
+      "text": "Statistical analysis of particle size results showed that the proportion of granules larger than 3.15 mm has a strong influence on product conformity in the [3.15–4) mm and [2–3.15) mm intervals, as well as on D50. An average value around 64% of particles >3.15 mm was identified as a key indicator of meeting AFCOME tolerances in these ranges. Optimizing sieve configuration and controlling this >3.15 mm fraction led to a significant reduction of refusals at storage, with the non-conforming proportion reduced to about 1.86% in some cases."
+    },
+    {
+      "chunk_id": 11,
+      "topic": "Storage, Ripening Time, and Evolution of Chemical Composition",
+      "text": "In the storage hall, the reaction between unreacted phosphate and residual phosphoric acid continues, so storage acts as a ripening stage to reach final commercial specifications. Monitoring of the chemical composition of finished product TSP (P2O5SE, P2O5SE+SC, P2O5total, AL, and H2O) over time showed that P2O5 contents gradually increase and AL and moisture decrease as ripening proceeds. Data for several days indicate that by around 21 days, the product reaches stable values satisfying AFCOME requirements, with P2O5SE near 41.8%, P2O5SE+SC around 45.7–45.8%, P2O5total about 47.7%, AL around 1.4%, and moisture about 3.2–3.4%. Particle size distributions measured in the hall show that the thermal cycle during storage does not significantly affect physical quality over this ripening period, confirming that 21 days is an appropriate minimum storage time."
+    },
+    {
+      "chunk_id": 12,
+      "topic": "Compliance at Line vs Destocked Product and FIFO Strategy",
+      "text": "Comparisons of compliance rates between line output and destocked product from storage halls for February, March, and April revealed a substantial drop in conformity when product is destocked. This degradation is mainly attributed to the mixing of conforming production days with non-conforming ones during storage and destocking, affecting both physical and chemical quality. To mitigate this, a FIFO strategy was implemented: each lot must be completely emptied before the next lot is started, and ripening time must be respected according to the arrival date in the hall. This approach helps maintain traceability, preserves the 21-day ripening time, and improves overall conformity of shipped TSP with AFCOME specifications."
+    }
+  ]
+}

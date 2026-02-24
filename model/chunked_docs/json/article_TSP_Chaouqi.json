@@ -1,0 +1,41 @@
+{
+  "source": "article_TSP_Chaouqi",
+  "total_chunks": 7,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "topic": "Introduction",
+      "text": "This document discusses the production process of Tripoli Super Phosphate (TSP) and its compliance with AFCOME standards. TSP is produced from phosphoric acid and treated rock phosphate, requiring specific chemical contents and particle size distribution."
+    },
+    {
+      "chunk_id": 2,
+      "topic": "Chemical Composition",
+      "text": "The TSP must have a minimum P2O5 content of 47%, at least 42% for P2O55K, at least 46% for P2O55K+citrate, and a maximum of 22 ppm Cd and 2% Al. These standards ensure the quality needed for agricultural use."
+    },
+    {
+      "chunk_id": 3,
+      "topic": "Particle Size Distribution",
+      "text": "The particle size distribution should be as follows: 1 to 2mm (1-4%), 2 to 3.15mm (24-36%), 3.15 to 4mm (48-62%), and 4 to 5mm (5-8%). The D50 value should be 3.25mm ± 0.25."
+    },
+    {
+      "chunk_id": 4,
+      "topic": "Production Phases",
+      "text": "The production process is divided into several phases, each affecting the quality of TSP. Key parameters are adjusted during these phases to ensure compliance with AFCOME requirements. The document details methods used for adjusting and measuring quality in different stages."
+    },
+    {
+      "chunk_id": 5,
+      "topic": "Parameters Adjusted",
+      "text": "Various parameters such as phosphoric acid concentration, rock phosphate treatment, mixing ratios, and storage time were varied to achieve the desired TSP characteristics. Formulas and formulas are mentioned, but not repeated here."
+    },
+    {
+      "chunk_id": 6,
+      "topic": "Quality Assurance",
+      "text": "The study found that a 21-day storage period in the hall meets AFCOME requirements. The physical quality of TSP is maintained during this period without significant changes due to thermal cycles. A FIFO strategy was implemented to avoid mixing non-compliant batches, which can degrade both chemical and physical qualities."
+    },
+    {
+      "chunk_id": 7,
+      "topic": "Conclusion",
+      "text": "The production process of Moroccan TSP aims to meet specific chemical and physical standards set by AFCOME. By adjusting various parameters during the production phases, the quality of TSP is ensured. The study concludes with a reference list including various studies on agricultural fertilization, soil science, and other relevant topics."
+    }
+  ]
+}
